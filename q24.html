@@ -1,0 +1,33 @@
+<!-- Question 24: Simple Interest
+Declare the following variables:
+Principal Amount = ₹50,000
+
+Interest Rate = 8% per year
+
+Time = 3 years
+Calculate simple interest and the total payable amount.
+ -->
+
+ 
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Variables</h1>
+
+<p id="p"></p>
+
+<script>
+ let principal = 50000;
+let rate = 8;
+let time = 3;
+
+let si = (principal * rate * time) / 100;
+let tP = principal + si;
+
+console.log("Simple Interest:"+si); 
+console.log("Total Payable Amount:"+tP); 
+
+</script>
+
+</body>
+</html>

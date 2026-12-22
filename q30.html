@@ -1,0 +1,33 @@
+<!-- 
+Question 30: Restaurant Bill Split
+Five friends visit a restaurant. Their total food bill is ₹4,500 before GST, and GST is 5%.
+Calculate the GST amount, final bill and amount payable by each person.
+  -->
+
+  
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Variables</h1>
+
+<h3> Restaurant Bill Split</h3>
+<p id="p"></p>
+
+<script>
+  // variable 
+  let friends = 5;
+  let foodBill = 4500;
+  let gstRate = 5;
+  // logic part
+  let gstAmount = (foodBill * gstRate) / 100;
+  let finalBill = foodBill + gstAmount;
+  let perPerson = finalBill / friends;
+  // printing part
+  console.log("GST Amount:", gstAmount); 
+  console.log("Final Bill:", finalBill); 
+  console.log("Amount Payable by Each Person:", perPerson); 
+</script>
+</body>
+</html
+
+

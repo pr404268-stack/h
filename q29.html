@@ -1,0 +1,53 @@
+<!-- 
+Question 29: Monthly Expense Calculation
+Expense	
+Amount
+
+Monthly Income	
+₹40,000
+
+Rent	
+₹8,000
+
+Food	
+₹5,000
+
+Travelling	
+₹3,000
+
+Shopping	
+₹4,000
+
+Other Expenses	
+₹2,000
+Calculate total expenses, remaining savings and savings percentage. -->
+
+
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Variables</h1>
+<h6> Monthly Expense Calculation</h6>
+<p id="p"></p>
+
+<script>
+    // variable
+    let monthlyIncome = 40000;
+    let rent = 8000;
+    let food = 5000;
+    let travelling = 3000;
+    let shopping = 4000;
+    let otherExpenses = 2000;
+    // logic part
+    let totalExpenses = rent + food + travelling + shopping + otherExpenses;
+    let remainingSavings = monthlyIncome - totalExpenses;
+    let savingsPercentage = (remainingSavings / monthlyIncome) * 100;
+    // printing part
+    console.log("Total Expenses:", totalExpenses);
+    console.log("Remaining Savings:", remainingSavings); 
+    console.log("Savings Percentage:", savingsPercentage + "%"); 
+
+</script>
+
+</body>
+</html>

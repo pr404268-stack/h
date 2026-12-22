@@ -1,0 +1,55 @@
+<!-- Question 16: Student Marks Calculation
+Declare variables for the following subject marks:
+Subject	
+Marks
+
+English	
+75
+
+Mathematics	
+85
+
+Science	
+90
+
+Computer	
+95
+
+Gujarati	
+80
+Calculate total marks, average marks and percentage. Assume each subject is out of 100 marks. -->
+
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Variables</h1>
+
+<p>Student Marks Calculation</p>
+
+<script>
+    // marks
+    var English	=75
+    var Mathematics	=85
+    var Science	=90
+    var Computer=95
+    var Gujarati=80
+
+    // logic part /total mark
+    totalmark=(English+Mathematics+Science+Computer+Gujarati);
+    // printing part
+    document.write("the totalmark ="+totalmark+"<br>");
+    // logic part/percentage
+    percentage=(totalmark*100)/500;
+    // printing part
+    document.write("the percentage="+percentage+"<br>");
+    // logic part/average
+    average=totalmark/5
+    // printing part
+    document.write("the average ="+average);
+</script>
+
+</body>
+</html>
+        
+        
+        
